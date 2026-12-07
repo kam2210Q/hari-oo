@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Grid Demo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1e3c72, #2a5298); /* new background */
+      color: #fff;
+    }
+    header {
+      background-color: #0d1b2a;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #e0e0e0;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #f0a500;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      gap: 20px;
+      padding: 20px;
+    }
+    .sidebar {
+      background-color: #1b263b;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .sidebar h2 {
+      margin-top: 0;
+      color: #f0a500;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+    .sidebar li {
+      margin: 10px 0;
+    }
+    .main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .grid-item {
+      background-color: #415a77;
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+    }
+    .grid-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .grid-item p {
+      margin: 10px;
+      font-weight: bold;
+      color: #f0f0f0;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+    .feature {
+      background-color: #1b263b;
+      padding: 15px;
+      border-radius: 8px;
+      flex: 1;
+      margin: 0 10px;
+      text-align: center;
+    }
+    footer {
+      background-color: #0d1b2a;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 0.9rem;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Modern Grid Layout</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Topics</h2>
+      <ul>
+        <li>Intro to Grid</li>
+        <li>Advanced Areas</li>
+        <li>Responsive Tricks</li>
+        <li>Grid vs Flexbox</li>
+      </ul>
+    </aside>
+
+    <section class="main">
+      <div class="grid-item">
+        <img src="https://wallpaperaccess.com/full/1848917.jpg" alt="City Scene">
+        <p>Urban Vibes</p>
+      </div>
+      <div class="grid-item">
+        <img src="https://wallpaperaccess.com/full/1848904.jpg" alt="Bridge at Night">
+        <p>Night Lights</p>
+      </div>
+      <div class="grid-item">
+        <img src="https://wallpaperaccess.com/download/night-lights-1848894" alt="Surface Texture">
+        <p>Abstract Detail</p>
+      </div>
+      <div class="grid-item">
+        <img src="https://wallpaperaccess.com/download/night-lights-1848890" alt="Nature View">
+        <p>Fresh Escape</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <h3>Adaptive</h3>
+      <p>Works on all devices</p>
+    </div>
+    <div class="feature">
+      <h3>Customizable</h3>
+      <p>Arrange elements your way</p>
+    </div>
+    <div class="feature">
+      <h3>Dynamic</h3>
+      <p>Perfect for modern layouts</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Modern Grid Demo, All rights reserved
+  </footer>
+</body>
+        </html>
